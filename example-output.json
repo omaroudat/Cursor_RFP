@@ -1,0 +1,424 @@
+{
+  "success": true,
+  "data": {
+    "evaluation": {
+      "overallScore": 67,
+      "maturityLevel": "developing",
+      "categoryScores": [
+        {
+          "category": "functional",
+          "categoryName": "Functional Requirements",
+          "score": 75,
+          "weight": 0.12,
+          "weightedScore": 9,
+          "criteria": [
+            {
+              "criterionId": "func-scope",
+              "level": "partially_addressed",
+              "score": 75,
+              "evidence": [
+                "Proposal covers core functional requirements including user management, reporting, and integration modules",
+                "Implementation phases clearly defined with feature breakdown"
+              ],
+              "gaps": [
+                "Mobile application requirements not fully addressed",
+                "Offline functionality requirements not mentioned"
+              ],
+              "recommendations": [
+                "Add detailed mobile app specifications including offline sync capabilities",
+                "Include user acceptance testing approach for all functional modules"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "technical",
+          "categoryName": "Technical Architecture",
+          "score": 72,
+          "weight": 0.2,
+          "weightedScore": 14.4,
+          "criteria": [
+            {
+              "criterionId": "tech-arch",
+              "level": "partially_addressed",
+              "score": 72,
+              "evidence": [
+                "Microservices architecture proposed with Kubernetes orchestration",
+                "API-first design mentioned with REST and GraphQL endpoints"
+              ],
+              "gaps": [
+                "No detailed architecture diagrams provided",
+                "Database design and data modeling not addressed"
+              ],
+              "recommendations": [
+                "Include comprehensive architecture diagrams (C4 model recommended)",
+                "Add database schema design and data flow documentation"
+              ]
+            },
+            {
+              "criterionId": "nfr",
+              "level": "partially_addressed",
+              "score": 65,
+              "evidence": [
+                "99.9% uptime SLA mentioned",
+                "Load balancing and auto-scaling approach described"
+              ],
+              "gaps": [
+                "Specific performance benchmarks not provided",
+                "Disaster recovery RTO/RPO not defined"
+              ],
+              "recommendations": [
+                "Define specific response time targets (e.g., <200ms for API calls)",
+                "Document DR strategy with RTO < 4 hours and RPO < 1 hour"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "regulatory",
+          "categoryName": "Regulatory Compliance",
+          "score": 58,
+          "weight": 0.18,
+          "weightedScore": 10.44,
+          "criteria": [
+            {
+              "criterionId": "reg-saudi",
+              "level": "partially_addressed",
+              "score": 58,
+              "evidence": [
+                "PDPL compliance mentioned with data protection measures",
+                "Reference to NCA guidelines in security section"
+              ],
+              "gaps": [
+                "No specific NCA ECC controls mapping provided",
+                "Vision 2030 alignment not explicitly addressed",
+                "CITC cloud regulations not mentioned"
+              ],
+              "recommendations": [
+                "Include NCA ECC compliance matrix mapping all applicable controls",
+                "Add Vision 2030 alignment statement showing digital transformation contribution",
+                "Document CITC cloud service provider compliance status"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "categoryName": "Security & Data",
+          "score": 62,
+          "weight": 0.28,
+          "weightedScore": 17.36,
+          "criteria": [
+            {
+              "criterionId": "data-residency",
+              "level": "partially_addressed",
+              "score": 55,
+              "evidence": [
+                "Primary data center mentioned as being in Riyadh",
+                "Data encryption at rest and in transit described"
+              ],
+              "gaps": [
+                "Secondary/DR site location not specified",
+                "Cross-border data transfer controls not addressed",
+                "Data sovereignty mechanisms not detailed"
+              ],
+              "recommendations": [
+                "Confirm all data centers (primary and DR) are within KSA borders",
+                "Document data transfer controls and approval process",
+                "Specify encryption key management location (must be in KSA)"
+              ]
+            },
+            {
+              "criterionId": "security",
+              "level": "partially_addressed",
+              "score": 68,
+              "evidence": [
+                "ISO 27001 certification mentioned",
+                "Multi-factor authentication and RBAC described",
+                "Security incident response process outlined"
+              ],
+              "gaps": [
+                "SOC 2 Type II report not mentioned",
+                "Penetration testing schedule not defined",
+                "Security awareness training for client staff not addressed"
+              ],
+              "recommendations": [
+                "Provide SOC 2 Type II report or commitment to obtain",
+                "Include quarterly penetration testing commitment",
+                "Add security awareness training program for end users"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "operational",
+          "categoryName": "Operations & Delivery",
+          "score": 70,
+          "weight": 0.08,
+          "weightedScore": 5.6,
+          "criteria": [
+            {
+              "criterionId": "delivery",
+              "level": "partially_addressed",
+              "score": 75,
+              "evidence": [
+                "Agile delivery methodology proposed",
+                "12-month implementation timeline with clear phases"
+              ],
+              "gaps": [
+                "Resource plan CVs not included",
+                "Governance structure not fully defined"
+              ],
+              "recommendations": [
+                "Include CVs of key project personnel",
+                "Define steering committee structure and escalation paths"
+              ]
+            },
+            {
+              "criterionId": "saudization",
+              "level": "partially_addressed",
+              "score": 50,
+              "evidence": [
+                "Local office in Riyadh mentioned"
+              ],
+              "gaps": [
+                "Saudization percentage not specified",
+                "Knowledge transfer plan not detailed",
+                "Local partnership structure not clear"
+              ],
+              "recommendations": [
+                "State current Saudization percentage and improvement plan",
+                "Include detailed knowledge transfer and training program",
+                "Clarify local entity structure and partnership arrangements"
+              ]
+            },
+            {
+              "criterionId": "risk",
+              "level": "fully_addressed",
+              "score": 80,
+              "evidence": [
+                "Comprehensive risk register with 25+ identified risks",
+                "Mitigation strategies for each risk category"
+              ],
+              "gaps": [],
+              "recommendations": [
+                "Add risk review cadence and escalation triggers"
+              ]
+            },
+            {
+              "criterionId": "support",
+              "level": "partially_addressed",
+              "score": 72,
+              "evidence": [
+                "24/7 support model proposed",
+                "L1/L2/L3 support tiers defined"
+              ],
+              "gaps": [
+                "Response time SLAs not specific enough",
+                "Arabic language support availability not confirmed"
+              ],
+              "recommendations": [
+                "Define specific SLA response times by severity level",
+                "Confirm Arabic-speaking support staff availability"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "localization",
+          "categoryName": "Localization",
+          "score": 55,
+          "weight": 0.08,
+          "weightedScore": 4.4,
+          "criteria": [
+            {
+              "criterionId": "localization",
+              "level": "partially_addressed",
+              "score": 55,
+              "evidence": [
+                "Arabic language UI support mentioned",
+                "RTL layout support confirmed"
+              ],
+              "gaps": [
+                "Arabic documentation availability not confirmed",
+                "Arabic technical support not addressed",
+                "Hijri calendar support not mentioned",
+                "Saudi formatting standards not addressed"
+              ],
+              "recommendations": [
+                "Confirm all documentation available in Arabic",
+                "Commit to Arabic-speaking technical support team",
+                "Include Hijri calendar and Saudi date/number formatting",
+                "Ensure cultural adaptation for Saudi user experience"
+              ]
+            }
+          ]
+        }
+      ],
+      "complianceGaps": [
+        {
+          "category": "Regulatory Compliance",
+          "criterion": "Saudi Regulatory Compliance",
+          "severity": "critical",
+          "description": "No specific NCA ECC controls mapping provided",
+          "regulatoryImpact": "Non-compliance with NCA requirements may result in regulatory penalties and inability to operate with government entities."
+        },
+        {
+          "category": "Security & Data",
+          "criterion": "Data Residency & Sovereignty",
+          "severity": "critical",
+          "description": "Cross-border data transfer controls not addressed",
+          "regulatoryImpact": "Unauthorized cross-border data transfer is a serious regulatory violation under PDPL."
+        },
+        {
+          "category": "Regulatory Compliance",
+          "criterion": "Saudi Regulatory Compliance",
+          "severity": "major",
+          "description": "Vision 2030 alignment not explicitly addressed",
+          "regulatoryImpact": "Lack of Vision 2030 alignment may affect government contract eligibility."
+        },
+        {
+          "category": "Security & Data",
+          "criterion": "Data Residency & Sovereignty",
+          "severity": "major",
+          "description": "Secondary/DR site location not specified",
+          "regulatoryImpact": "Data residency violations may result in contract termination and regulatory action."
+        },
+        {
+          "category": "Operations & Delivery",
+          "criterion": "Local Presence & Saudization",
+          "severity": "major",
+          "description": "Saudization percentage not specified",
+          "regulatoryImpact": "Nitaqat non-compliance affects company's ability to obtain work permits and government contracts."
+        },
+        {
+          "category": "Localization",
+          "criterion": "Localization & Arabic Support",
+          "severity": "minor",
+          "description": "Arabic documentation availability not confirmed",
+          "regulatoryImpact": null
+        }
+      ],
+      "riskFlags": [
+        {
+          "id": "risk-data-residency",
+          "title": "Data Residency Non-Compliance Risk",
+          "severity": "high",
+          "category": "Regulatory",
+          "description": "The proposal does not fully address data residency requirements. DR site location is not confirmed to be within Saudi Arabia, and cross-border data transfer controls are not documented.",
+          "mitigation": "Clarify data hosting locations, ensure primary data centers are in KSA, document data flow controls.",
+          "regulatoryReference": "PDPL Article 29 - Cross-border data transfer restrictions"
+        },
+        {
+          "id": "risk-nca",
+          "title": "NCA Cybersecurity Compliance Gap",
+          "severity": "high",
+          "category": "Security",
+          "description": "The proposal references NCA guidelines but does not provide a detailed ECC controls mapping. This creates compliance uncertainty for government procurement.",
+          "mitigation": "Conduct NCA ECC gap assessment, document security controls alignment, obtain necessary certifications.",
+          "regulatoryReference": "NCA Essential Cybersecurity Controls (ECC)"
+        },
+        {
+          "id": "risk-saudization",
+          "title": "Saudization / Local Presence Gap",
+          "severity": "medium",
+          "category": "Operational",
+          "description": "The proposal mentions a local office but does not specify Saudization percentages or workforce composition. Knowledge transfer plans are also unclear.",
+          "mitigation": "Establish local office, develop Saudization plan, partner with local entities if needed.",
+          "regulatoryReference": "Nitaqat Program - Ministry of Human Resources"
+        },
+        {
+          "id": "risk-localization",
+          "title": "Arabic Localization Gap",
+          "severity": "medium",
+          "category": "Operational",
+          "description": "While Arabic UI is mentioned, Arabic documentation and support availability is not confirmed. Hijri calendar and Saudi formatting standards are not addressed.",
+          "mitigation": "Add Arabic UI/UX support, provide Arabic documentation, ensure Arabic-speaking support staff.",
+          "regulatoryReference": null
+        }
+      ],
+      "recommendations": [
+        {
+          "priority": "critical",
+          "area": "Saudi Regulatory Compliance",
+          "title": "Include NCA ECC compliance matrix",
+          "description": "Include NCA ECC compliance matrix mapping all applicable controls",
+          "expectedImpact": "Addressing this will significantly improve Saudi Regulatory Compliance compliance and reduce regulatory risk."
+        },
+        {
+          "priority": "critical",
+          "area": "Data Residency & Sovereignty",
+          "title": "Document data transfer controls",
+          "description": "Document data transfer controls and approval process",
+          "expectedImpact": "Addressing this will significantly improve Data Residency & Sovereignty compliance and reduce regulatory risk."
+        },
+        {
+          "priority": "critical",
+          "area": "Data Residency & Sovereignty",
+          "title": "Confirm all data centers are within KSA",
+          "description": "Confirm all data centers (primary and DR) are within KSA borders",
+          "expectedImpact": "Addressing this will significantly improve Data Residency & Sovereignty compliance and reduce regulatory risk."
+        },
+        {
+          "priority": "high",
+          "area": "Saudi Regulatory Compliance",
+          "title": "Add Vision 2030 alignment statement",
+          "description": "Add Vision 2030 alignment statement showing digital transformation contribution",
+          "expectedImpact": "This improvement will strengthen the proposal's alignment with Saudi Regulatory Compliance requirements."
+        },
+        {
+          "priority": "high",
+          "area": "Security & Cybersecurity",
+          "title": "Provide SOC 2 Type II report",
+          "description": "Provide SOC 2 Type II report or commitment to obtain",
+          "expectedImpact": "This improvement will strengthen the proposal's alignment with Security & Cybersecurity requirements."
+        },
+        {
+          "priority": "high",
+          "area": "Local Presence & Saudization",
+          "title": "State Saudization percentage",
+          "description": "State current Saudization percentage and improvement plan",
+          "expectedImpact": "This improvement will strengthen the proposal's alignment with Local Presence & Saudization requirements."
+        },
+        {
+          "priority": "medium",
+          "area": "Technical Architecture & Design",
+          "title": "Include architecture diagrams",
+          "description": "Include comprehensive architecture diagrams (C4 model recommended)",
+          "expectedImpact": "This enhancement will improve overall proposal quality in Technical Architecture & Design."
+        },
+        {
+          "priority": "medium",
+          "area": "Localization & Arabic Support",
+          "title": "Confirm Arabic documentation",
+          "description": "Confirm all documentation available in Arabic",
+          "expectedImpact": "This enhancement will improve overall proposal quality in Localization & Arabic Support."
+        },
+        {
+          "priority": "medium",
+          "area": "Non-Functional Requirements",
+          "title": "Document DR strategy",
+          "description": "Document DR strategy with RTO < 4 hours and RPO < 1 hour",
+          "expectedImpact": "This enhancement will improve overall proposal quality in Non-Functional Requirements."
+        },
+        {
+          "priority": "low",
+          "area": "Delivery Model & Milestones",
+          "title": "Include CVs of key personnel",
+          "description": "Include CVs of key project personnel",
+          "expectedImpact": "Optional improvement for Delivery Model & Milestones to exceed expectations."
+        }
+      ],
+      "executiveSummary": "The Technical Proposal demonstrates a developing level of maturity with an overall score of 67%. While the proposal adequately covers core functional and technical requirements, there are significant gaps in Saudi Arabia-specific compliance areas that require immediate attention.\n\nCritical gaps have been identified in NCA ECC compliance documentation and data residency controls. The proposal must include detailed NCA controls mapping and confirm that all data (including disaster recovery) will be hosted within Saudi Arabia borders. These are mandatory requirements for government and enterprise contracts in KSA.\n\nThe proposal shows strength in risk management and project delivery methodology, but needs improvement in localization, Saudization commitments, and regulatory alignment. We recommend addressing the critical compliance gaps before submission to avoid disqualification or contract complications.",
+      "evaluatedAt": "2026-01-06T14:30:00.000Z"
+    },
+    "metadata": {
+      "rfpFile": "Ministry-XYZ-RFP-2026.pdf",
+      "proposalFile": "TechCorp-Technical-Proposal.docx",
+      "rfpWordCount": 15420,
+      "proposalWordCount": 28650,
+      "analysisMethod": "llm",
+      "processingTime": 45230
+    }
+  }
+}

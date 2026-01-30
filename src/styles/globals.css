@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* SAMI-AEC Brand Colors - Light Theme */
+  --color-sami-green: #4a8c2a;
+  --color-sami-green-light: #5fa03a;
+  --color-sami-green-dark: #3d7623;
+  --color-sami-navy: #1a3a5c;
+  --color-sami-navy-light: #2a4a6c;
+  --color-sami-navy-dark: #0f2840;
+  --color-background: #ffffff;
+  --color-surface: #f8faf8;
+  --color-border: #e0e8e0;
+  --color-text-primary: #1a3a5c;
+  --color-text-secondary: #5a6a7a;
+  --color-text-muted: #8a9aa8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', sans-serif;
+  background: #ffffff;
+  min-height: 100vh;
+  color: #1a3a5c;
+}
+
+/* Custom scrollbar - SAMI style */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f4f0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(74, 140, 42, 0.4);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(74, 140, 42, 0.6);
+}
+
+/* Subtle pattern overlay for sections */
+.sami-pattern {
+  background-image: 
+    linear-gradient(rgba(74, 140, 42, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 140, 42, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Card styles - Light theme */
+.card-sami {
+  background: #ffffff;
+  border: 1px solid #e0e8e0;
+  box-shadow: 0 2px 8px rgba(26, 58, 92, 0.06);
+  transition: all 0.3s ease;
+}
+
+.card-sami:hover {
+  border-color: rgba(74, 140, 42, 0.3);
+  box-shadow: 0 4px 16px rgba(26, 58, 92, 0.1);
+}
+
+/* Score ring animation */
+@keyframes score-fill {
+  from {
+    stroke-dashoffset: 283;
+  }
+}
+
+.score-ring {
+  animation: score-fill 1.5s ease-out forwards;
+}
+
+/* SAMI gradient text */
+.gradient-text-sami {
+  background: linear-gradient(135deg, #4a8c2a 0%, #1a3a5c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Green accent text */
+.text-sami-green {
+  color: #4a8c2a;
+}
+
+/* Navy text */
+.text-sami-navy {
+  color: #1a3a5c;
+}
+
+/* Pulse animation */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+/* Fade in animation */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+/* Staggered children animation */
+.stagger-children > * {
+  opacity: 0;
+  animation: fade-in-up 0.5s ease-out forwards;
+}
+
+.stagger-children > *:nth-child(1) { animation-delay: 0.1s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.2s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.3s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.4s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.5s; }
+.stagger-children > *:nth-child(6) { animation-delay: 0.6s; }
+
+/* Progress bar animation */
+@keyframes progress-fill {
+  from {
+    width: 0%;
+  }
+}
+
+.progress-bar {
+  animation: progress-fill 1s ease-out forwards;
+}
+
+/* SAMI Button style - Green */
+.btn-sami {
+  background: linear-gradient(135deg, #4a8c2a 0%, #3d7623 100%);
+  color: white;
+  font-weight: 600;
+  padding: 12px 32px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(74, 140, 42, 0.25);
+}
+
+.btn-sami:hover {
+  background: linear-gradient(135deg, #5fa03a 0%, #4a8c2a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(74, 140, 42, 0.3);
+}
+
+.btn-sami:disabled {
+  background: #e0e8e0;
+  color: #8a9aa8;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Severity badges */
+.badge-critical {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  color: white;
+}
+
+.badge-high {
+  background: linear-gradient(135deg, #ea580c, #f97316);
+  color: white;
+}
+
+.badge-medium {
+  background: linear-gradient(135deg, #d97706, #f59e0b);
+  color: white;
+}
+
+.badge-low {
+  background: linear-gradient(135deg, #4a8c2a, #5fa03a);
+  color: white;
+}
+
+/* Maturity level colors */
+.maturity-non_compliant { color: #dc2626; }
+.maturity-initial { color: #ea580c; }
+.maturity-developing { color: #d97706; }
+.maturity-established { color: #4a8c2a; }
+.maturity-optimized { color: #1a3a5c; }
+
+/* Header - White with border */
+.header-sami {
+  background: #ffffff;
+  border-bottom: 1px solid #e0e8e0;
+  box-shadow: 0 1px 3px rgba(26, 58, 92, 0.05);
+}
+
+/* Glow effects */
+.glow-green {
+  box-shadow: 0 0 20px rgba(74, 140, 42, 0.2);
+}
+
+.glow-navy {
+  box-shadow: 0 0 20px rgba(26, 58, 92, 0.2);
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Drop zone - Light theme */
+.drop-zone-sami {
+  border: 2px dashed #c0d0c0;
+  background: #f8faf8;
+  transition: all 0.3s ease;
+}
+
+.drop-zone-sami:hover,
+.drop-zone-sami.active {
+  border-color: #4a8c2a;
+  background: rgba(74, 140, 42, 0.05);
+}
+
+/* Divider */
+.divider-sami {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e0e8e0, transparent);
+}
+
+/* Section backgrounds */
+.bg-surface {
+  background: #f8faf8;
+}
+
+.bg-white {
+  background: #ffffff;
+}
+
+/* Border colors */
+.border-sami {
+  border-color: #e0e8e0;
+}
+
+.border-sami-green {
+  border-color: rgba(74, 140, 42, 0.3);
+}
